@@ -1,0 +1,11 @@
+node_modules/
+chrome-profile/
+plugin_data/
+downloads/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+tmp/
+.tmp/

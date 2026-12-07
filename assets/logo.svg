@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="28" y1="24" x2="228" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#311042" />
+    </linearGradient>
+    <linearGradient id="flowWave" x1="56" y1="72" x2="200" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="playGold" x1="106" y1="96" x2="164" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in (26px inset on 256x256 canvas) -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#bgGrad)" stroke="url(#flowWave)" stroke-width="6" />
+  <!-- Flowing Cinema Ribbon -->
+  <path d="M58 158C78 122 98 182 126 134C148 96 172 152 198 98" stroke="url(#flowWave)" stroke-width="14" stroke-linecap="round" opacity="0.38" />
+  <!-- Lens / Frame Ring -->
+  <circle cx="128" cy="128" r="50" stroke="url(#flowWave)" stroke-width="8" fill="#0B1120" fill-opacity="0.72" />
+  <!-- Play / Video Prism -->
+  <path d="M114 103.5C114 100.3 117.5 98.3 120.3 100L158.5 123.5C161.2 125.1 161.2 128.9 158.5 130.5L120.3 154C117.5 155.7 114 153.7 114 150.5V103.5Z" fill="url(#playGold)" />
+  <!-- AI Sparkle Badge -->
+  <path d="M184 58L188.5 70.5L201 75L188.5 79.5L184 92L179.5 79.5L167 75L179.5 70.5L184 58Z" fill="#FDE047" />
+</svg>

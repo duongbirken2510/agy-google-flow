@@ -1,0 +1,35 @@
+{
+  "name": "agy-google-flow",
+  "version": "1.0.0",
+  "description": "Antigravity plugin for Google Flow (Nano Banana Pro + Omni 1.2 Flash / Veo) with a single persistent Chrome profile MCP server across all projects and accounts, plus FFmpeg & Ultimatte transparent VFX post-processing.",
+  "type": "module",
+  "main": "src/mcp-server.mjs",
+  "bin": {
+    "agy-google-flow-mcp": "./src/mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node src/mcp-server.mjs",
+    "install:plugin": "node scripts/install.mjs",
+    "uninstall:plugin": "node scripts/uninstall.mjs",
+    "test:mcp": "node scripts/smoke-test-mcp.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "mcp",
+    "google-flow",
+    "nano-banana-pro",
+    "veo",
+    "omni-flash",
+    "vfx",
+    "ffmpeg"
+  ],
+  "author": "Duong Birken",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

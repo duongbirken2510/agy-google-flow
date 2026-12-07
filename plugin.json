@@ -1,0 +1,21 @@
+{
+  "name": "agy-google-flow",
+  "displayName": "Agy Google Flow",
+  "version": "1.0.0",
+  "description": "Generate studio AI images (Nano Banana Pro), 720p videos (Omni 1.2 Flash / Veo), and zero-fringe transparent VP9 WebM VFX via Google Flow using one persistent Chrome profile shared across every project and Antigravity account.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Duong Birken",
+    "url": "https://github.com/duongbirken2510"
+  },
+  "homepage": "https://github.com/duongbirken2510/agy-google-flow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongbirken2510/agy-google-flow.git"
+  },
+  "suggestedPrompts": [
+    "Check Google Flow login status or open the persistent Chrome profile to sign in once",
+    "Generate a 9:16 character portrait and locked-tripod 720p loop video with Google Flow",
+    "Create a transparent VP9 alpha WebM mascot VFX from a Google Flow green-screen clip"
+  ]
+}
