@@ -5,10 +5,10 @@
   "description": "Generate studio AI images (Nano Banana Pro), 720p videos (Omni 1.2 Flash / Veo), and zero-fringe transparent VP9 WebM VFX via Google Flow using one persistent Chrome profile shared across every project and Antigravity account.",
   "logo": "assets/logo.svg",
   "author": {
-    "name": "Duong Birken",
-    "url": "https://github.com/duongbirken2510"
+    "name": "Dương Birken",
+    "url": "https://duongbirken.deta.vn"
   },
-  "homepage": "https://github.com/duongbirken2510/agy-google-flow",
+  "homepage": "https://duongbirken.deta.vn",
   "repository": {
     "type": "git",
     "url": "https://github.com/duongbirken2510/agy-google-flow.git"
