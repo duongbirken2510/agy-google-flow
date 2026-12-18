@@ -183,3 +183,4 @@ If **`agy-google-flow`** accelerates your daily creative & agentic workflows, yo
 ## License
 
 Released under the [MIT License](LICENSE) © 2026 [**Dương Birken**](https://duongbirken.deta.vn) ([`duongbirken2510`](https://github.com/duongbirken2510)).
+[![M8ven Score](https://m8ven.ai/badge/mcp/duongbirken2510-agy-google-flow-a2xqjx?v=5c61ae2caf9afae00846edcb5144ac79)](https://m8ven.ai/mcp/duongbirken2510-agy-google-flow-a2xqjx?s=readme)
